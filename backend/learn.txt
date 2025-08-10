@@ -1,0 +1,19 @@
+under this we learn new concept of web socket and about its documentations...
+
+in web sockets events are of two types-->
+
+in-built events -->
+# connection {when connection establish} 
+# disconnection {when connection disconnected}
+
+custom events-->we create that events
+.
+.
+.
+.
+.
+io = server
+socket = single user
+
+on = event listen krna
+emit = event fire krna 
